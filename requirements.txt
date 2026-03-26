@@ -6,4 +6,4 @@ Pillow==8.2.0
 # PyYAML 5.1 used by http_client.py - CVE-2020-1747 (arbitrary code execution)
 PyYAML==5.1
 # requests used by http_client.py
-requests==2.3.0
+requests==2.33.0
